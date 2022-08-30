@@ -3,9 +3,7 @@
 ### リクエスト
 
 ```json
-{
-    "localhost:3000/api/v1/tours/detail/:id":"localhost:3000/api/v1/tours/detail/1",
-}
+    "localhost:3000/api/v1/tours/detail/:id":"localhost:3000/api/v1/tours/detail/1"
 ```
 - localhost:3000/api/v1/tours/detail/:id ...ツアー詳細を表示するURL(:idを変えることで対応したツアーの詳細を閲覧）
 
