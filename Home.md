@@ -3,6 +3,7 @@ Welcome to the R4FY wiki!
 ## APIの機能
 - [/api/v1/login ログイン](./login)
 - [/api/v1/logout ログアウト](./logout)
+- [/api/v1/tours ツアー一覧](./tours)
 
 ## 画面の説明
 
