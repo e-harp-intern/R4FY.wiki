@@ -1,4 +1,4 @@
-## `POST` `localhost:3000/api/v1/login`
+## `GET` `localhost:3000/api/v1/tours`
 全てのデータを日付の降順で取得するための機能です。
 ### リクエスト
 リクエストのパラメータはありません。
