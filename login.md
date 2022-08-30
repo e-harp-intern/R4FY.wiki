@@ -1,11 +1,25 @@
+## `POST` `localhost:3000/api/v1/login`
+これは何をするため。の機能です。
 ### リクエスト
-
-emailとpasswordをリクエスト
+```json
+{
+    "email":"admin@mail.local",
+    "password":"password"
+}
+```
+- email ...ログインするアカウントのemail
+- password ...ログインするアカウントのpassword
 
 ### レスポンス
+```json
+{
+    "status": "success",
+    "data": {}
+}
+```
+- status ...ログインに成功した場合sucessをレスポンス
+- data ...
 
-passwordとemailが一致している場合ログイン成功
 
 ### エラー
-
-error ...passwordとemailが一致していない場合ログインに失敗
+- error ...存在しないemailとpasswordを入力
