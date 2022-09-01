@@ -7,6 +7,7 @@ Welcome to the R4FY wiki!
 - [/api/v1/tours ツアー詳細](./tourdetail)
 - [/api/v1/admins 管理者アカウント作成](./admins)
 - [/api/v1/guides ガイドアカウント作成](./guides)
+- [/api/v1/touradds ツアー予定作成](./touradds)
 
 ## 画面の説明
 
