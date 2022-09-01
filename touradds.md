@@ -1,0 +1,39 @@
+## `POST` `localhost:3000/api/v1/touradds`
+ツアー予定を追加するための機能です。
+### リクエスト
+```json
+{
+    "name":"すすきの観光",
+    "start_datetime":"2022-08-31T18:20:00",
+    "end_datetime":"2022-08-31T20:30:00",
+    "adult_num":"3",
+    "child_num":"0",
+    "guide_num":"1",
+    "schedule_input_deadline":"2022-08-30T17:00:00",
+    "remind_date":"2022-08-23",
+    "memo":"焼肉"
+}
+```
+- name ...ツアー名
+- start_datetime ...ツアー開始日時
+- end_datetime ...ツアー終了日時
+- adult_num ...大人参加人数
+- child_num ...子供参加人数
+- guide_num ...ガイド人数
+- schedule_input_deadline ...参加可否入力期限日時
+- remind_date ...リマインド日付
+- memo ...ツアーメモ
+
+### レスポンス
+```json
+{
+    "status": "success",
+    "data": {}
+}
+```
+- status ...ツアー予定追加が成功したかどうかの状態
+- data ...予定追加したときに返すデータ
+
+
+### エラー
+エラーのパラメータはありません。
