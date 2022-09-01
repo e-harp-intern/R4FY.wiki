@@ -1,4 +1,4 @@
-## `POST` `localhost:3000/api/v1/touradds`
+## `POST` `localhost:3000/api/v1/tours`
 ツアー予定を追加するための機能です。
 ### リクエスト
 ```json
