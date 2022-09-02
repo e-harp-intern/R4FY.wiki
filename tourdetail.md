@@ -13,79 +13,41 @@
     "status": "success",
     "data": {
         "tour": {
-            "id": 2,
-            "name": "大通公園観光",
-            "start_datetime": "2020-07-26T13:00:00.000Z",
-            "end_datetime": "2020-07-26T15:00:00.000Z",
-            "adalt_num": 8,
-            "child_num": 4,
-            "guide_num": 2,
-            "tour_state_code": 2,
+            "id": 1,
+            "name": "時計台観光",
+            "start_datetime": "2020-06-26T17:00:00.000Z",
+            "end_datetime": "2020-06-26T18:00:00.000Z",
+            "adult_num": 10,
+            "child_num": 1,
+            "guide_num": 1,
+            "tour_state_code": 1,
             "schedule_input_deadline": "2020-06-20T21:00:00.000Z",
-            "remind_date": "2020-07-25",
+            "remind_date": "2020-06-25",
             "sent_remind": true,
             "memo": "",
-            "created_at": "2022-08-31T05:41:32.672Z",
-            "updated_at": "2022-08-31T05:41:32.672Z"
+            "created_at": "2022-09-02T00:12:50.137Z",
+            "updated_at": "2022-09-02T00:12:50.137Z"
         },
-        "guideschedule": [
+        "guide_schedules": [],
+        "tour_guides": [
             {
                 "id": 1,
-                "tour_id": 2,
+                "tour_id": 1,
                 "guide_id": 1,
-                "answered": true,
-                "possible": true,
-                "created_at": "2022-08-31T05:41:33.122Z",
-                "updated_at": "2022-08-31T05:41:33.122Z"
-            },
-            {
-                "id": 2,
-                "tour_id": 2,
-                "guide_id": 2,
-                "answered": true,
-                "possible": true,
-                "created_at": "2022-08-31T05:41:33.142Z",
-                "updated_at": "2022-08-31T05:41:33.142Z"
-            },
-            {
-                "id": 3,
-                "tour_id": 2,
-                "guide_id": 3,
-                "answered": true,
-                "possible": true,
-                "created_at": "2022-08-31T05:41:33.161Z",
-                "updated_at": "2022-08-31T05:41:33.161Z"
-            },
-            {
-                "id": 4,
-                "tour_id": 2,
-                "guide_id": 4,
-                "answered": true,
-                "possible": true,
-                "created_at": "2022-08-31T05:41:33.180Z",
-                "updated_at": "2022-08-31T05:41:33.180Z"
-            }
-        ],
-        "tourguide": [
-            {
-                "id": 2,
-                "tour_id": 2,
-                "guide_id": 2,
                 "achievements_entered": true,
                 "attend": true,
                 "memo": "",
-                "created_at": "2022-08-31T05:41:33.245Z",
-                "updated_at": "2022-08-31T05:41:33.245Z"
-            },
-            {
-                "id": 5,
-                "tour_id": 2,
-                "guide_id": 4,
-                "achievements_entered": true,
-                "attend": true,
-                "memo": "",
-                "created_at": "2022-08-31T05:41:33.296Z",
-                "updated_at": "2022-08-31T05:41:33.296Z"
+                "created_at": "2022-09-02T00:12:50.721Z",
+                "updated_at": "2022-09-02T00:12:50.721Z",
+                "guide": {
+                    "id": 1,
+                    "name": "田中としき",
+                    "email": "tanaka@mail.local",
+                    "memo": "東京に行きました",
+                    "is_invalid": true,
+                    "created_at": "2022-09-02T00:12:49.939Z",
+                    "updated_at": "2022-09-02T00:12:49.939Z"
+                }
             }
         ]
     }
