@@ -16,4 +16,4 @@ Welcome to the R4FY wiki!
 - [日付関連](./日付関連)
 
 ## その他
-- [書き方のサンプル](./sample)
+- [API機能の説明：書き方のサンプル](./sample)
