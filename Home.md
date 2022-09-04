@@ -1,13 +1,18 @@
 Welcome to the R4FY wiki!
 
 ## APIの機能
+### セッション関連
 - [`post` /api/v1/login ログイン](./login)
 - [`delete` /api/v1/logout ログアウト](./logout)
-- [`get` /api/v1/tours ツアー一覧](./tours)
-- [`get` /api/v1/tours/[id] ツアー詳細](./tourdetail)
+
+### ユーザー関連
 - [`post` /api/v1/admins 管理者アカウント作成](./admins)
 - [`post` /api/v1/guides ガイドアカウント作成](./guides)
+
+### ツアー関連
+- [`get` /api/v1/tours ツアー一覧](./tours)
 - [`post` /api/v1/tours ツアー予定作成](./touradds)
+- [`get` /api/v1/tours/[id] ツアー詳細](./tourdetail)
 - [`delete` /api/v1/tours/[id] ツアー中止](./delete-tours)
 
 ## 画面の説明
