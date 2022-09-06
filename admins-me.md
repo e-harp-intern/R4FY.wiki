@@ -1,4 +1,4 @@
-## `GET` localhost:3000/api/v1/admins
+## `GET` `localhost:3000/api/v1/admins`
 
 現在ログインしている管理者の名前を表示するための機能です。
 
