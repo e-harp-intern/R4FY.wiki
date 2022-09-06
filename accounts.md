@@ -1,4 +1,4 @@
-## `GET`　`localhost:3000/api/v1/accounts`
+## `GET` `localhost:3000/api/v1/accounts`
 全てのアカウント一覧（管理者＆ガイド）を取得するための機能です。
 ## リクエスト
 リクエストのパラメータはありません。
