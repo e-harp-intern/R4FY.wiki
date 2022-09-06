@@ -17,7 +17,7 @@ Welcome to the R4FY wiki!
 - [`get` /api/v1/tours/[id] ツアー詳細](./tourdetail)
 - [`delete` /api/v1/tours/[id] ツアー中止](./delete-tours)
 - [`post` /api/v1/tours/[id]/guides 担当者を決定](./tour-id-guides-post)
-- [`delete` /api/v1/tours/[id]/guides 担当者を決定](./tour-id-guides-delete)
+- [`delete` /api/v1/tours/[id]/guides 担当者をリセット](./tour-id-guides-delete)
 
 ## 画面の説明
 
