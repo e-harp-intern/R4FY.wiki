@@ -7,7 +7,7 @@ Welcome to the R4FY wiki!
 
 ### ユーザー関連
 - [`post` /api/v1/admins 管理者アカウント作成](./admins)
-- [`get` /api/v1//admins/me　管理者の自分自身の情報を取得する](./admins/me)
+- [`get` /api/v1//admins/me　管理者の自分自身の情報を取得する](./admins-me)
 - [`post` /api/v1/guides ガイドアカウント作成](./guides)
 
 ### ツアー関連
