@@ -14,10 +14,9 @@
         "id": 1,
         "name": "管理者",
         "email": "admin@mail.local",
-        "password_digest": "$2a$12$7xwSpR.xH89FO6GBxJstV.VWqbC3xshjufcwSgNYyL2jxu6jol1xG",
         "is_invalid": false,
-        "created_at": "2022-09-06T01:06:17.767Z",
-        "updated_at": "2022-09-06T01:06:17.767Z"
+        "created_at": "2022-09-07T05:24:47.112Z",
+        "updated_at": "2022-09-07T05:24:47.112Z"
     }
 }
 ```
