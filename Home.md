@@ -10,6 +10,7 @@ Welcome to the R4FY wiki!
 - [`get` /api/v1/admins/me　管理者の自分自身の情報を取得する](./admins-me)
 - [`post` /api/v1/guides ガイドアカウント作成](./guides)
 - [`get` /api/v1/accounts アカウント一覧を取得](./accounts)
+- [`delete` /api/v1/admins/[id] 管理者の削除](./admins-delete)
 
 ### ツアー関連
 - [`get` /api/v1/tours ツアー一覧](./tours)
