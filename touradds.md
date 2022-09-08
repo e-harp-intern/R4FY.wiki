@@ -28,7 +28,24 @@
 ```json
 {
     "status": "success",
-    "data": {}
+    "data": {
+        "tour": {
+            "id": 45,
+            "name": "すすきの観光",
+            "start_datetime": "2022-08-31T18:20:00.000Z",
+            "end_datetime": "2022-08-31T20:30:00.000Z",
+            "adult_num": 3,
+            "child_num": 0,
+            "guide_num": 1,
+            "tour_state_code": 1,
+            "schedule_input_deadline": "2022-08-30T17:00:00.000Z",
+            "remind_date": "2022-08-23",
+            "sent_remind": false,
+            "memo": "焼肉",
+            "created_at": "2022-09-08T07:03:12.590Z",
+            "updated_at": "2022-09-08T07:03:12.590Z"
+        }
+    }
 }
 ```
 - status ...ツアー予定追加が成功したかどうかの状態
