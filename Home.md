@@ -8,7 +8,8 @@ Welcome to the R4FY wiki!
 ### ユーザー関連
 - [`post` /api/v1/admins 管理者アカウント作成](./admins)
 - [`get` /api/v1/admins/me　管理者の自分自身の情報を取得する](./admins-me)
-- [`patch` /api/v1/admins/[id]　管理者情報（名前とメール）を変更する](./admins-update)
+- [`patch` /api/v1/admins/[id]　管理者情報（名前、メール）を変更する](./admins-update)
+- [`patch` /api/v1/guides/[id]　ガイド情報（名前、メール、メモ）を変更する](./guides-update)
 - [`post` /api/v1/guides ガイドアカウント作成](./guides)
 - [`get` /api/v1/accounts アカウント一覧を取得](./accounts)
 - [`delete` /api/v1/admins/[id] 管理者の削除](./admins-delete)
