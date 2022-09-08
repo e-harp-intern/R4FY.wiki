@@ -1,4 +1,4 @@
-## `PATCH` `localhost:3000/api/v1/admins/update`
+## `PATCH` `localhost:3000/api/v1/admins/:id`
 
 管理者情報（名前やメール）を変更するための機能です。
 
