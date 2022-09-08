@@ -1,6 +1,6 @@
 ## `PATCH` `localhost:3000/api/v1/admins/email_info_change`
 
-管理者情報のメールを変更するための機能です。
+管理者のメールを変更するための機能です。
 
 ### リクエスト
 #### 例
