@@ -15,6 +15,7 @@ Welcome to the R4FY wiki!
 - [`get` /api/v1/accounts アカウント一覧を取得](./accounts)
 - [`delete` /api/v1/admins/[id] 管理者の削除](./admins-delete)
 - [`delete` /api/v1/guides/[id] ガイドの削除](./guides-delete)
+- [`PUT` /api/v1/guides/[token]/schedule ガイドスケジュールの反映](./guides_schedule-update)
 
 ### ツアー関連
 - [`get` /api/v1/tours ツアー一覧](./tours)
