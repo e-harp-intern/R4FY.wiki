@@ -13,7 +13,7 @@
 #### 例（メールだけの場合）
 ```json
 {
-    "email":"admin1@mail.com"
+    "email":"admin@mail.local"
 }
 ```
 
@@ -21,7 +21,7 @@
 ```json
 {
     "name":"アドミン1",
-    "email":"admin1@mail.com"
+    "email":"admin@mail.local"
 }
 ```
 
