@@ -1,7 +1,7 @@
 ## `GET` `localhost:3000/api/v1/accounts`
 全てのアカウント一覧（管理者＆ガイド）を取得するための機能です。
 ## リクエスト
-例）`localhost:3000/api/v1/tours?name=テスト&email=test@`
+例）`localhost:3000/api/v1/acounts?name=テスト&email=test@`
 - `name` ...検索したい名前を入力（フルネームでも、一部検索でも可能）
 - `email` ...検索したいメールアドレスを入力（全部でも一部でも可能）  
 
