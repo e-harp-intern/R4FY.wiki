@@ -1,5 +1,5 @@
-## `GET` `localhost:3000/api/v1/guides/tzW6XfapMSbp9W9LnZYNNA`
-トークンを利用して、ガイド情報・ツアー情報を取得する機能です
+## `GET` `localhost:3000/api/v1/guides/tzW6XfapMSbp9W9LnZYNNA/schedules`
+トークンを利用して、ガイド情報・ツアー情報・入力済の参加可否情報を取得する機能です
 ### リクエスト
 
 リクエストのパラメータはありません
@@ -33,7 +33,9 @@
             "memo": "",
             "created_at": "2022-09-07T05:48:41.257Z",
             "updated_at": "2022-09-07T05:48:41.257Z"
-        }
+        },
+        "answered": false,
+        "possible": false
     }
 }
 ```
