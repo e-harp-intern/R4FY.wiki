@@ -31,7 +31,7 @@ Welcome to the R4FY wiki!
 - [`delete` /api/v1/tours/[id]/guides 担当者をリセット](./tour-id-guides-delete)
 
 ## 画面の説明
-- [色対応表](./scc-color)
+- [色対応表](./css-color)
 
 ## 処理について
 - [日付関連](./日付関連)
