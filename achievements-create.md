@@ -1,7 +1,13 @@
-## `POST` `localhost:3000/api/v1/achievements/1/achievements/1`
+## `POST` `localhost:3000/api/v1/tours/1/achievements/1`
 ガイドの実績を登録するための機能です。
 ### リクエスト
-リクエストのパラメータはありません
+```json
+{
+    "achievements_entered" : true,
+    "attend": false,
+    "memo": "konnn"
+}
+```
 
 ### レスポンス
 ```json
@@ -12,10 +18,10 @@
         "id": 1,
         "tour_id": 1,
         "guide_id": 1,
-        "attend": true,
-        "memo": "",
+        "attend": false,
+        "memo": "konnn",
         "created_at": "2022-09-07T02:52:43.957Z",
-        "updated_at": "2022-09-09T02:12:22.176Z"
+        "updated_at": "2022-09-09T04:57:49.400Z"
     }
 }
 ```
