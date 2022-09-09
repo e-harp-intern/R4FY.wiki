@@ -1,4 +1,4 @@
-## `GET` `localhost:3000/api/v1/tours/:id/templates`
+## `GET` `localhost:3000/api/v1/templates/1`
 指定されたIDのツアーテンプレートの表示を行う機能です
 ### リクエスト
 
@@ -21,7 +21,13 @@
 ```
 - status ...アカウント削除が成功したかどうかの状態
 - data ...アカウントを削除したときに返すデータ
-
+- id ...ツアーテンプレートのID
+- neme ...ツアー名
+- start_datetime ...開始日
+- end_datetime ...終了日
+- guide_num ...ガイド人数
+- created_at ...作成日
+- updated_at ...更新日
 
 ### エラー
 - error ...存在しないURLを入力
