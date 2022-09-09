@@ -3,7 +3,6 @@
 ### リクエスト
 ```json
 {
-    "achievements_entered" : true,
     "attend": false,
     "memo": "konnn"
 }
