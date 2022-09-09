@@ -14,6 +14,7 @@ Welcome to the R4FY wiki!
 - [`patch` /api/v1/guides/[id]　ガイド情報（名前、メール、メモ）を変更する](./guides-updates)
 - [`delete` /api/v1/admins/[id] 管理者の削除](./admins-delete)
 - [`delete` /api/v1/guides/[id] ガイドの削除](./guides-delete)
+- [`post` /api/v1/achievements/[tour_id]/achievements/[guide_id] 実績の登録](./achievements-create)
 
 ### スケジュール関連
 - [`get` /api/v1/guides/[token]/schedules ガイド情報・ツアー情報の取得](./guides-index)
