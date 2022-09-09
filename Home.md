@@ -21,8 +21,8 @@ Welcome to the R4FY wiki!
 - [`patch` /api/v1/guides/[id]　ガイド情報（名前、メール、メモ）を変更する](./guides-updates)
 
 ## スケジュール関連
-- [`get` /api/v1/guides/[token]/schedules ガイド情報・ツアー情報の取得](./guides-index)
-- [`patch` /api/v1/guides/[token]/schedules ガイドスケジュールの反映](./guides-update)
+- [`get` /api/v1/schedules/[token] ガイド情報・ツアー情報の取得](./guides-index)
+- [`patch` /api/v1/schedules/[token] ガイドスケジュールの反映](./guides-update)
 
 ## ツアー関連
 ### ツアー全般
