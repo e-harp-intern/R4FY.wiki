@@ -1,4 +1,4 @@
-## `GET` `localhost:3000/api/v1/guides/tzW6XfapMSbp9W9LnZYNNA/schedules`
+## `GET` `localhost:3000/api/v1/schedules/tzW6XfapMSbp9W9LnZYNNA`
 トークンを利用して、ガイド情報・ツアー情報・入力済の参加可否情報を取得する機能です
 ### リクエスト
 
