@@ -25,7 +25,7 @@ Welcome to the R4FY wiki!
 - [`post` /api/v1/tours ツアー予定作成](./touradds)
 - [`get` /api/v1/tours/[id] ツアー詳細](./tourdetail)
 - [`delete` /api/v1/tours/[id] ツアー中止](./delete-tours)
-- [`get` /api/v1/tours/[id]/templates ツアーテンプレートの表示](./tours-show)
+- [`get` /api/v1/templates/[id] ツアーテンプレートの表示](./templates-index)
 
 
 ### ツアー担当者関連
