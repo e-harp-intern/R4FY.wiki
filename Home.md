@@ -26,7 +26,7 @@ Welcome to the R4FY wiki!
 - [`delete` /api/v1/tours/[id] ツアー中止](./delete-tours)
 
 ### 実績関連
-- [`post` /api/v1/achievements/[tour_id]/achievements/[guide_id] 実績の登録](./achievements-create)
+- [`post` /api/v1/tours/[tour_id]/achievements/[guide_id] 実績の登録](./achievements-create)
 
 ### ツアー担当者関連
 - [`post` /api/v1/tours/[id]/guides 担当者を決定](./tour-id-guides-post)
