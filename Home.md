@@ -5,15 +5,20 @@ Welcome to the R4FY wiki!
 - [`post` /api/v1/login ログイン](./login)
 - [`delete` /api/v1/logout ログアウト](./logout)
 
-### ユーザー関連
+### アカウント関連
+#### アカウント全般
 - [`get` /api/v1/accounts アカウント一覧を取得](./accounts)
+
+#### 管理者
 - [`post` /api/v1/admins 管理者アカウント作成](./admins)
-- [`post` /api/v1/guides ガイドアカウント作成](./guides)
+- [`delete` /api/v1/admins/[id] 管理者の削除](./admins-delete)
 - [`get` /api/v1/admins/me　管理者の自分自身の情報を取得する](./admins-me)
 - [`patch` /api/v1/admins/[id]　管理者情報（名前、メール）を変更する](./admins-update)
-- [`patch` /api/v1/guides/[id]　ガイド情報（名前、メール、メモ）を変更する](./guides-updates)
-- [`delete` /api/v1/admins/[id] 管理者の削除](./admins-delete)
+
+#### ガイド
+- [`post` /api/v1/guides ガイドアカウント作成](./guides)
 - [`delete` /api/v1/guides/[id] ガイドの削除](./guides-delete)
+- [`patch` /api/v1/guides/[id]　ガイド情報（名前、メール、メモ）を変更する](./guides-updates)
 
 ### スケジュール関連
 - [`get` /api/v1/guides/[token]/schedules ガイド情報・ツアー情報の取得](./guides-index)
