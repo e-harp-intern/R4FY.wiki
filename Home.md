@@ -38,7 +38,7 @@ Welcome to the R4FY wiki!
 - [`post` /api/v1/tours/[id]/guides 担当者を決定](./tour-id-guides-post)
 - [`delete` /api/v1/tours/[id]/guides 担当者をリセット](./tour-id-guides-delete)
 
-### ツアーテンプレート関連
+## ツアーテンプレート関連
 - [`get` /api/v1/templates/[id] ツアーテンプレートの表示](./templates-index)
 
 # 画面の説明
