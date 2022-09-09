@@ -14,7 +14,6 @@ Welcome to the R4FY wiki!
 - [`patch` /api/v1/guides/[id]　ガイド情報（名前、メール、メモ）を変更する](./guides-updates)
 - [`delete` /api/v1/admins/[id] 管理者の削除](./admins-delete)
 - [`delete` /api/v1/guides/[id] ガイドの削除](./guides-delete)
-- [`post` /api/v1/achievements/[tour_id]/achievements/[guide_id] 実績の登録](./achievements-create)
 
 ### スケジュール関連
 - [`get` /api/v1/guides/[token]/schedules ガイド情報・ツアー情報の取得](./guides-index)
@@ -26,13 +25,15 @@ Welcome to the R4FY wiki!
 - [`get` /api/v1/tours/[id] ツアー詳細](./tourdetail)
 - [`delete` /api/v1/tours/[id] ツアー中止](./delete-tours)
 
-### ツアーテンプレート関連
-- [`get` /api/v1/templates/[id] ツアーテンプレートの表示](./templates-index)
-
+### 実績関連
+- [`post` /api/v1/achievements/[tour_id]/achievements/[guide_id] 実績の登録](./achievements-create)
 
 ### ツアー担当者関連
 - [`post` /api/v1/tours/[id]/guides 担当者を決定](./tour-id-guides-post)
 - [`delete` /api/v1/tours/[id]/guides 担当者をリセット](./tour-id-guides-delete)
+
+### ツアーテンプレート関連
+- [`get` /api/v1/templates/[id] ツアーテンプレートの表示](./templates-index)
 
 ## 画面の説明
 - [色対応表](./css-color)
