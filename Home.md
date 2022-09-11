@@ -32,6 +32,7 @@ Welcome to the R4FY wiki!
 - [`delete` /api/v1/tours/[id] ツアー中止](./delete-tours)
 
 ### ツアー担当者実績
+- [`get` /api/v1/tours/[tour_id]/achievements 実績をツアー単位で一括取得](./tour-achievements)
 - [`post` /api/v1/tours/[tour_id]/achievements/[guide_id] 実績の登録](./achievements-create)
 
 ### ツアー担当者関連
