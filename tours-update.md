@@ -33,4 +33,4 @@
 
 
 ### エラー
-- error ...存在しないemailとpasswordを入力
+- error ...間違えたURLを入力
