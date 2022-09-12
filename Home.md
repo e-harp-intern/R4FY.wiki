@@ -13,6 +13,7 @@ Welcome to the R4FY wiki!
 - [`post` /api/v1/admins 管理者アカウント作成](./admins)
 - [`delete` /api/v1/admins/[id] 管理者の削除](./admins-delete)
 - [`get` /api/v1/admins/me　管理者の自分自身の情報を取得する](./admins-me)
+- [`get` /api/v1/admins/[id]　指定されたIDの管理者の情報を取得する](./admins-index)
 - [`patch` /api/v1/admins/[id]　管理者情報（名前、メール）を変更する](./admins-update)
 
 ### ガイド
