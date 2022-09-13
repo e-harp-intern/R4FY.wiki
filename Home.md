@@ -45,6 +45,7 @@ Welcome to the R4FY wiki!
 ## ツアーテンプレート関連
 - [`get` /api/v1/templates/[id] ツアーテンプレートの表示](./template-index)
 - [`get` /api/v1/templates ツアーテンプレートの一覧表示](./templates-index)
+- [`post` /api/v1/templates ツアーテンプレート作成](./templates-create)
 
 # 画面の説明
 ## 全般
