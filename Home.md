@@ -36,6 +36,7 @@ Welcome to the R4FY wiki!
 - [`post` /api/v1/tours ツアー予定作成](./touradds)
 - [`get` /api/v1/tours/[id] ツアー詳細](./tourdetail)
 - [`delete` /api/v1/tours/[id] ツアー中止](./delete-tours)
+- [`patch` /api/v1/tours/[id] ツアー情報更新](./tour-update)
 
 ### ツアー担当者実績
 - [`get` /api/v1/tours/[tour_id]/achievements 実績をツアー単位で一括取得](./tour-achievements)
