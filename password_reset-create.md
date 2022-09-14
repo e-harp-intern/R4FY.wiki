@@ -1,9 +1,14 @@
-## `POST` `localhost:3000/api/v1/admins/:id/password/reset`
+## `POST` `localhost:3000/api/v1/password/reset`
 
 管理者パスワードを再発行するための機能です。
 
 ### リクエスト
-なし
+```json
+{
+    "email": "admin@mail.local"
+}
+```
+- `email` ...再設定対象のアカウントのメールアドレス
 
 ### レスポンス
 #### 例
