@@ -4,11 +4,13 @@
 ### リクエスト
 ```json
 {
-  "guides": [2, 4]
+  "guides": [2, 4],
+  "send_mail":false
 }
 ```
 - id ...ツアーIDです。URL側で指定します。
 - guides ...必ず配列で担当ガイドのIDを指定します。
+- send_mail ...担当ガイド決定メール送信フラグです。trueの場合送信し、falseの場合送信しません。
 
 ### レスポンス
 ```json
