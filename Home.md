@@ -46,7 +46,7 @@ Welcome to the R4FY wiki!
 
 ### ツアー担当者関連
 - [`post` /api/v1/tours/[id]/guides 担当者を決定](./tour-id-guides-post)
-- [`delete` /api/v1/tours/[id]/guides 担当者をリセット](./tour-id-guides-delete)
+- ~~[`delete` /api/v1/tours/[id]/guides 担当者をリセット](./tour-id-guides-delete)~~
 - [`patch` /api/v1/tours/[tour_id]/guides/[guide_id]/chedules ガイドの参加可否情報を変更](./tours-update)
 
 ## ツアーテンプレート関連
