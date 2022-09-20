@@ -1,4 +1,4 @@
-## `GET` localhost:3000/api/v1/tours/[tour_id]/achievements
+## `GET` `localhost:3000/api/v1/tours/[tour_id]/achievements`
 
 ガイドの実績をツアー単位で取得します
 
