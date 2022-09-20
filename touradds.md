@@ -23,6 +23,7 @@
 - schedule_input_deadline ...参加可否入力期限日時
 - remind_date ...リマインド日付
 - memo ...ツアーメモ
+- send_mail ...ガイドに予定入力メールを送信するか
 
 ### レスポンス
 ```json
