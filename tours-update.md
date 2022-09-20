@@ -1,5 +1,5 @@
 ## `PACTH` `localhost:3000/api/v1/tours/2/guides/1/schedules`
-ガイドの実績を登録するための機能です。
+ガイドの参加可否情報を変更するための機能です。
 ### リクエスト
 ```json
 {
