@@ -39,6 +39,7 @@ Welcome to the R4FY wiki!
 - [`patch` /api/v1/tours/[id] ツアー情報更新](./tour-update)
 - [`post` /api/v1/tours/[tour_id]/schedules/mail 予定入力メールの再送](./tour_schedule-create)
 - [`post` /api/v1/tours/[tour_id]/schedules/guides/[guide_id] ツアー予定入力にガイドを新しく追加](./tour_schedules-create)
+- [`post` /api/v1/tours/[id]/complete ツアー完了](./tour-complete)
 
 ### ツアー担当者実績
 - [`get` /api/v1/tours/[tour_id]/achievements 実績をツアー単位で一括取得](./tour-achievements)
