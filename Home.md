@@ -42,7 +42,7 @@ Welcome to the R4FY wiki!
 
 ### ツアー担当者実績
 - [`get` /api/v1/tours/[tour_id]/achievements 実績をツアー単位で一括取得](./tour-achievements)
-- [`post` /api/v1/tours/[tour_id]/achievements/[guide_id] 実績の登録](./achievements-create)
+- ~~[`post` /api/v1/tours/[tour_id]/achievements/[guide_id] 実績の登録](./achievements-create)~~
 
 ### ツアー担当者関連
 - [`post` /api/v1/tours/[id]/guides 担当者を決定](./tour-id-guides-post)
