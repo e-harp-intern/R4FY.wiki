@@ -15,6 +15,7 @@ Welcome to the R4FY wiki!
 - [`get` /api/v1/admins/me　管理者の自分自身の情報を取得する](./admins-me)
 - [`get` /api/v1/admins/[id]　指定されたIDの管理者の情報を取得する](./admins-index)
 - [`patch` /api/v1/admins/[id]　管理者情報（名前、メール、パスワード）を変更する](./admins-update)
+- [`post` /api/v1/admins/[id]/re_enable 管理者アカウント復活](./admins-re-enable)
 
 ### 管理者パスワード関連
 - [`post` /api/v1/password/reset 管理者パスワード再設定メールの送信](./password_reset-create)
